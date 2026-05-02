@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Teori Pemrograman Web B</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="main-header">
+            <h1>Laporan Teori Pemrograman Web B</h1>
+        </header>
+
+        <!-- FORM UTAMA -->
+        <form action="success.html" method="GET" class="data-form">
+
+            <!-- ISI LAPORAN TEORI -->
+            <article class="report-content">
+                <section class="topic">
+                    <h3>1. Pertanyaan Seputar Tag</h3>
+                    <div class="q-a">
+                        <p class="question">a. Apa yang dimaksud dengan tag pada HTML?</p>
+                        <p class="answer">Tag HTML adalah penanda yang digunakan untuk memberitahu browser cara menampilkan konten halaman web. Tag ditulis di antara tanda kurung sudut (&lt;&gt;) dan biasanya terdiri dari tag pembuka dan tag penutup. Contoh: &lt;p&gt; adalah tag pembuka paragraf dan &lt;/p&gt; adalah tag penutupnya.</p>
+                    </div>
+                    <div class="q-a">
+                        <p class="question">b. Apa itu pembuka dan penutup tag? Apakah terdapat pada semua jenis tag?</p>
+                        <p class="answer">
+                            • Tag Pembuka: Menandai awal elemen, ditulis sebagai &lt;namatag&gt;, contoh: &lt;h1&gt;.<br>
+                            • Tag Penutup: Menandai akhir elemen, ditulis sebagai &lt;/namatag&gt;, contoh: &lt;/h1&gt;.<br>
+                            Tidak semua tag memiliki tag penutup. Tag yang disebut self-closing tag atau void element tidak memiliki penutup karena tidak memiliki konten di dalamnya. Contoh: &lt;br&gt;, &lt;img&gt;, &lt;hr&gt;, &lt;input&gt;.
+                        </p>
+                    </div>
+                </section>
+
+                <section class="topic">
+                    <h3>2. Pertanyaan Seputar Element</h3>
+                    <div class="q-a">
+                        <p class="question">a. Apa yang dimaksud dengan element?</p>
+                        <p class="answer">Element HTML adalah kombinasi dari tag pembuka, konten, dan tag penutup yang membentuk satu unit lengkap. Element merepresentasikan satu komponen struktural pada halaman web. Contoh: &lt;p&gt;Ini adalah paragraf&lt;/p&gt; adalah satu element paragraf.</p>
+                    </div>
+                    <div class="q-a">
+                        <p class="question">b. Apa yang dimaksud dengan tagname, attribute, dan content pada element?</p>
+                        <p class="answer">
+                            • Tagname: Nama tag yang menentukan jenis atau fungsi element, misalnya p (paragraf), h1 (judul), a (anchor/tautan).<br>
+                            • Attribute: Informasi tambahan yang ditulis di dalam tag pembuka untuk mengatur perilaku atau tampilan element. Terdiri dari pasangan nama dan nilai. Contoh: href="https://example.com" pada tag &lt;a&gt;.<br>
+                            • Content: Isi element yang berada di antara tag pembuka dan tag penutup. Content bisa berupa teks, gambar, atau element HTML lainnya (nested element).
+                        </p>
+                    </div>
+                    <div class="q-a">
+                        <p class="question">c. Apakah elemen dapat ditumpuk? Apa yang terjadi bila demikian?</p>
+                        <p class="answer">Ya, elemen HTML dapat ditumpuk (nested). Artinya satu element berada di dalam element lain. Contoh: &lt;p&gt;Teks &lt;strong&gt;tebal&lt;/strong&gt; ini&lt;/p&gt;. Saat elemen ditumpuk, browser merender seluruh elemen secara hierarkis membentuk struktur pohon (DOM tree). Penting untuk menutup tag secara berurutan agar struktur dokumen valid dan konten tampil dengan benar.</p>
+                    </div>
+                </section>
+
+                <section class="topic">
+                    <h3>3. Pertanyaan Seputar Anchor</h3>
+                    <div class="q-a">
+                        <p class="question">a. Apa yang dimaksud dengan anchor?</p>
+                        <p class="answer">Anchor adalah element HTML yang digunakan untuk membuat tautan (hyperlink) ke halaman lain, file, alamat email, atau lokasi tertentu dalam halaman yang sama. Element anchor ditandai dengan tag &lt;a&gt;.</p>
+                    </div>
+                    <div class="q-a">
+                        <p class="question">b. Bagaimana cara anchor berfungsi (pendefinisian dan pengaplikasian)?</p>
+                        <p class="answer">
+                            • Pendefinisian: Anchor didefinisikan menggunakan tag &lt;a&gt; dengan attribute href yang berisi URL tujuan. Contoh: &lt;a href="https://example.com"&gt;Kunjungi Website&lt;/a&gt;.<br>
+                            • Pengaplikasian: Ketika pengguna mengklik teks di dalam tag &lt;a&gt;, browser akan menavigasi ke URL dalam href. Attribute target seperti "_blank" membuat tautan terbuka di tab baru. Anchor juga dapat mengarah ke bagian tertentu dalam halaman menggunakan fragment identifier (#id).
+                        </p>
+                    </div>
+                </section>
+
+                <section class="topic">
+                    <h3>4. Pertanyaan Seputar Multimedia</h3>
+                    <div class="multimedia-layout">
+                        <div class="m-column">
+                            <strong>A. Text</strong>
+                            <ul>
+                                <li>Tag untuk memanipulasi konten teks: Contoh: &lt;p&gt;, &lt;span&gt;, &lt;strong&gt;, &lt;em&gt;, &lt;b&gt;, &lt;i&gt;. Tag ini mengatur tampilan dan makna semantik teks seperti tebal, miring, dan penekanan.</li>
+                                <li>Tag untuk memanipulasi struktur konten teks: Contoh: &lt;h1&gt;-&lt;h6&gt; (judul), &lt;ul&gt;/&lt;ol&gt;/&lt;li&gt; (daftar), &lt;blockquote&gt; (kutipan), &lt;br&gt; (baris baru). Tag ini mengatur hierarki dan tata letak konten.</li>
+                            </ul>
+                        </div>
+                        <div class="m-column">
+                            <strong>B. Image</strong>
+                            <ul>
+                                <li>Penyebab gambar tidak tampil: Kemungkinan penyebabnya adalah path/URL gambar salah atau file tidak ada, nama file berbeda huruf besar/kecil (case-sensitive), file gambar rusak atau format tidak didukung browser, atau izin akses file server yang dibatasi.</li>
+                                <li>Jika ada teks pengganti gambar: Yang muncul adalah nilai dari attribute alt. Misalnya alt="Logo Perusahaan", maka teks tersebut ditampilkan di tempat gambar. Jika attribute alt kosong, browser hanya menampilkan ikon gambar rusak (broken image icon).</li>
+                            </ul>
+                        </div>
+                        <div class="m-column">
+                            <strong>C. Audio</strong>
+                            <ul>
+                                <li>Memasukkan audio source dari web (non-lokal): Gunakan tag &lt;audio&gt; dengan tag &lt;source&gt; dan isi attribute src dengan URL langsung ke file audio. Contoh: &lt;audio controls&gt;&lt;source src="https://example.com/audio.mp3" type="audio/mpeg"&gt;&lt;/audio&gt;.</li>
+                            </ul>
+                        </div>
+                        <div class="m-column">
+                            <strong>D. Video</strong>
+                            <ul>
+                                <li>Bila atribut autoplay tidak berjalan: Hal ini terjadi karena kebijakan browser modern (autoplay policy) yang memblokir video ber-autoplay dengan suara.</li>
+                                <li>Solusinya: Tambahkan attribute muted bersamaan dengan autoplay. Contoh: &lt;video autoplay muted loop&gt;.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+            </article>
+
+            <hr>
+             <!-- BOX IDENTITAS DI ATAS SOAL -->
+            <div class="identity-box">
+                <table class="form-table">
+                    <tr>
+                        <td width="10%"><label for="nama">Nama</label></td>
+                        <td><input type="text" id="nama" name="nama" placeholder="Masukkan Nama" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="nim">NIM</label></td>
+                        <td><input type="text" id="nim" name="nim" maxlength="15" placeholder="Maks 15 Karakter" required></td>
+                    </tr>
+                </table>
+            </div>
+            
+            <!-- BOX TANGGAL -->
+            <div class="date-box">
+                <table class="form-table">
+                    <tr>
+                        <td width="10%"><label for="tanggal">Tanggal</label></td>
+                        <td><input type="date" id="tanggal" name="tanggal" required></td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- TOMBOL DI LUAR BOX -->
+            <div class="submit-container">
+                <button type="submit" class="btn-hover">Kirim Laporan</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

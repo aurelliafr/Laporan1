@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Laporan 1 Pemrograman Web B</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh; /* Mengisi tinggi layar */
+            display: grid;
+            place-items: center; 
+            font-family: sans-serif;
+            overflow: hidden;
+        }
+
+        .gif-background {
+            position: fixed; /* Fixed lebih stabil untuk full screen */
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .message-box {
+            background: rgba(255, 255, 255, 0.8);
+            color: #2ecc71;
+            padding: 20px 40px;
+            border-radius: 15px;
+            font-size: 2rem;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjUweXR6eDF3YWc4aGZycnhqdXMyM3k5eDdnejZ2NmhtZ3pxMHRyMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4SiaVVWrW6VFmIs9ec/giphy.gif" class="gif-background">
+
+    <div class="message-box">
+        Data Telah Berhasil Dikirim!
+    </div>
+
+</body>
+</html>
